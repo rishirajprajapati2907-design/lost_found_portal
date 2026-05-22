@@ -1,0 +1,18 @@
+.h-font{
+    font-family: 'Merienda', cursive;
+}
+.h-line{
+    position: absolute;
+    width: 150px;
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%,-50%);
+    height: 1.7px;
+}
+
+.custom-bg{
+    background-color: #20c997 !important;
+}
+.custom-bg:hover{
+    background-color: #20c997;
+}
